@@ -50,7 +50,7 @@ practice  : only on systems I own or have permission to test
 
 GitHub: [github.com/amir-ali0](https://github.com/amir-ali0)
 
-LinkedIn: [linkedin.com/in/amir-ali-1a3751458](https://www.linkedin.com/in/amir-ali-1a3751458)
+LinkedIn: [linkedin.com/in/amir-ali-2173bb309](https://www.linkedin.com/in/amir-ali-2173bb309)
 
 <div align="center">
 
