@@ -8,7 +8,7 @@
 
 <br />
 
-![Profile visits](https://komarev.com/ghpvc/?username=amir-ali0&label=PROFILE+VISITS&color=238636&style=flat-square)
+<img src="https://komarev.com/ghpvc/?username=amir-ali0&label=PROFILE+VISITS&color=238636&style=flat-square" alt="Profile visits" />
 
 </div>
 
