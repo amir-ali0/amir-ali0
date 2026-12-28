@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="292" viewBox="0 0 920 292" role="img" aria-labelledby="title desc">
+  <title id="title">Profile terminal session</title>
+  <desc id="desc">A terminal readout of Amir Ali's studies and security interests.</desc>
+  <rect width="920" height="292" rx="18" fill="#070b08"/>
+  <rect x="1" y="1" width="918" height="290" rx="17" fill="none" stroke="#1f6b3a" stroke-width="2"/>
+
+  <rect x="0" y="0" width="920" height="46" rx="18" fill="#0d1711"/>
+  <rect x="0" y="28" width="920" height="18" fill="#0d1711"/>
+  <circle cx="28" cy="23" r="5.5" fill="#ff5f57"/>
+  <circle cx="46" cy="23" r="5.5" fill="#febc2e"/>
+  <circle cx="64" cy="23" r="5.5" fill="#28c840"/>
+  <text x="86" y="28" fill="#8fb59a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">session.log</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">
+    <text x="28" y="82" fill="#7d9a86">$</text>
+    <text x="48" y="82" fill="#e8ffe9">cat identity.txt</text>
+
+    <text x="28" y="116" fill="#3dff7a">name</text>
+    <text x="168" y="116" fill="#c8f5d4">Amir Ali</text>
+    <text x="28" y="144" fill="#3dff7a">handle</text>
+    <text x="168" y="144" fill="#c8f5d4">amir-ali0</text>
+    <text x="28" y="172" fill="#3dff7a">study</text>
+    <text x="168" y="172" fill="#c8f5d4">B.Tech, Computer Science and Engineering</text>
+    <text x="28" y="200" fill="#3dff7a">years</text>
+    <text x="168" y="200" fill="#c8f5d4">June 2024  →  June 2028</text>
+    <text x="28" y="228" fill="#3dff7a">year</text>
+    <text x="168" y="228" fill="#c8f5d4">3rd year</text>
+    <text x="28" y="256" fill="#3dff7a">mode</text>
+    <text x="168" y="256" fill="#c8f5d4">learn, break down, understand, report</text>
+  </g>
+</svg>
