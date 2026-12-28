@@ -6,6 +6,10 @@
 
 <img src="./assets/session.svg" alt="Terminal session with Amir Ali's studies and handle" width="100%" />
 
+<br />
+
+![Profile visits](https://komarev.com/ghpvc/?username=amir-ali0&label=PROFILE+VISITS&color=238636&style=flat-square)
+
 </div>
 
 <br />
@@ -42,9 +46,11 @@ learning  : ethical hacking, seo analysis, reverse engineering, malware analysis
 practice  : only on systems I own or have permission to test
 ```
 
-## `$ contact --github`
+## `$ contact --links`
 
-Find me on GitHub: [github.com/amir-ali0](https://github.com/amir-ali0)
+GitHub: [github.com/amir-ali0](https://github.com/amir-ali0)
+
+LinkedIn: [linkedin.com/in/amir-ali-1a3751458](https://www.linkedin.com/in/amir-ali-1a3751458)
 
 <div align="center">
 
